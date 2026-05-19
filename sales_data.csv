@@ -1,0 +1,501 @@
+Order ID,Order Date,Region,City,Segment,Category,Product Name,Sales,Quantity,Discount,Profit
+ORD-1000,2024-03-30,West,Bangalore,Home Office,Office Supplies,Paper,3579.56,6,0.36,-374.61
+ORD-1001,2024-10-12,Central,Kolkata,Home Office,Technology,Printer,187.87,9,0.24,-7.48
+ORD-1002,2024-02-05,East,Bangalore,Corporate,Furniture,Table,803.84,8,0.38,-93.37
+ORD-1003,2024-08-31,East,Delhi,Consumer,Office Supplies,Notebook,4787.81,10,0.61,215.56
+ORD-1004,2024-07-20,Central,Delhi,Home Office,Furniture,Sofa,4389.52,4,0.6,915.03
+ORD-1005,2024-01-04,South,Delhi,Corporate,Office Supplies,Notebook,3012.75,7,0.12,100.82
+ORD-1006,2024-02-05,West,Chennai,Consumer,Furniture,Sofa,3792.8,4,0.4,-349.06
+ORD-1007,2024-07-16,East,Hyderabad,Home Office,Technology,Phone,1456.31,9,0.45,489.17
+ORD-1008,2024-11-08,East,Chennai,Home Office,Technology,Laptop,131.49,8,0.65,-9.74
+ORD-1009,2024-12-21,West,Kolkata,Home Office,Office Supplies,Notebook,883.87,3,0.01,6.42
+ORD-1010,2024-10-16,East,Kolkata,Consumer,Office Supplies,Stapler,4836.23,1,0.42,252.23
+ORD-1011,2024-10-24,West,Hyderabad,Consumer,Technology,Laptop,941.2,10,0.45,136.18
+ORD-1012,2024-11-26,Central,Kolkata,Home Office,Office Supplies,Notebook,4875.97,3,0.17,1573.29
+ORD-1013,2024-05-26,Central,Delhi,Home Office,Furniture,Table,4668.55,3,0.23,507.31
+ORD-1014,2024-08-04,West,Hyderabad,Consumer,Office Supplies,Pen,1350.06,10,0.14,360.33
+ORD-1015,2024-12-10,East,Bangalore,Consumer,Furniture,Table,1028.06,2,0.14,-78.25
+ORD-1016,2024-11-10,West,Chennai,Home Office,Technology,Monitor,1373.08,8,0.66,-216.75
+ORD-1017,2024-12-02,East,Kolkata,Home Office,Office Supplies,Paper,2489.09,6,0.29,16.68
+ORD-1018,2024-04-03,West,Chennai,Corporate,Technology,Printer,3293.31,1,0.2,-144.65
+ORD-1019,2024-08-12,East,Delhi,Home Office,Office Supplies,Notebook,483.22,4,0.57,-82.1
+ORD-1020,2024-06-22,East,Delhi,Home Office,Furniture,Chair,226.48,4,0.32,-35.12
+ORD-1021,2024-03-28,West,Chennai,Consumer,Office Supplies,Stapler,805.17,3,0.35,5.29
+ORD-1022,2024-08-16,South,Mumbai,Home Office,Office Supplies,Pen,1526.53,8,0.67,-166.26
+ORD-1023,2024-10-30,West,Bangalore,Home Office,Furniture,Sofa,499.0,6,0.38,-25.51
+ORD-1024,2024-07-20,West,Chennai,Corporate,Office Supplies,Pen,3929.44,8,0.66,287.96
+ORD-1025,2024-05-10,East,Delhi,Corporate,Office Supplies,Paper,3850.12,7,0.53,995.07
+ORD-1026,2024-11-04,Central,Delhi,Home Office,Furniture,Table,2132.58,9,0.2,658.45
+ORD-1027,2024-02-29,East,Kolkata,Home Office,Technology,Laptop,3521.68,5,0.39,-501.34
+ORD-1028,2024-12-06,South,Bangalore,Home Office,Technology,Laptop,2707.2,9,0.04,82.43
+ORD-1029,2024-10-01,West,Bangalore,Consumer,Technology,Printer,823.08,9,0.16,-4.78
+ORD-1030,2024-07-11,South,Bangalore,Home Office,Office Supplies,Stapler,3479.73,5,0.21,-341.27
+ORD-1031,2024-09-28,West,Bangalore,Home Office,Office Supplies,Stapler,1987.07,9,0.31,672.57
+ORD-1032,2024-04-13,East,Kolkata,Corporate,Office Supplies,Stapler,2562.4,2,0.44,20.1
+ORD-1033,2024-03-14,East,Hyderabad,Consumer,Office Supplies,Stapler,2756.35,10,0.58,-257.93
+ORD-1034,2024-01-23,Central,Chennai,Corporate,Office Supplies,Pen,211.02,2,0.56,68.05
+ORD-1035,2024-04-18,East,Bangalore,Home Office,Furniture,Table,2813.41,6,0.0,-60.7
+ORD-1036,2024-07-10,West,Delhi,Corporate,Technology,Laptop,429.0,4,0.19,99.48
+ORD-1037,2024-07-07,South,Mumbai,Consumer,Office Supplies,Notebook,4786.87,10,0.5,79.68
+ORD-1038,2024-04-10,South,Mumbai,Consumer,Technology,Phone,2884.18,5,0.1,-348.14
+ORD-1039,2024-07-22,Central,Bangalore,Corporate,Technology,Phone,4245.09,1,0.03,-256.81
+ORD-1040,2024-03-05,West,Mumbai,Home Office,Technology,Monitor,909.46,5,0.65,94.49
+ORD-1041,2024-06-21,East,Bangalore,Corporate,Technology,Laptop,1743.15,8,0.07,-107.85
+ORD-1042,2024-10-24,East,Hyderabad,Consumer,Furniture,Bookcase,4354.36,9,0.4,175.55
+ORD-1043,2024-03-15,East,Chennai,Home Office,Furniture,Table,4149.66,7,0.04,754.38
+ORD-1044,2024-06-24,Central,Delhi,Consumer,Technology,Monitor,307.14,10,0.61,-57.42
+ORD-1045,2024-12-17,West,Chennai,Home Office,Technology,Laptop,4788.5,7,0.67,1484.97
+ORD-1046,2024-05-01,East,Chennai,Consumer,Furniture,Bookcase,1914.64,1,0.24,480.71
+ORD-1047,2024-03-20,West,Hyderabad,Corporate,Office Supplies,Paper,3687.28,7,0.01,-703.8
+ORD-1048,2024-05-04,Central,Delhi,Corporate,Technology,Laptop,2442.74,10,0.34,207.21
+ORD-1049,2024-12-28,Central,Hyderabad,Home Office,Technology,Laptop,4752.71,2,0.06,488.87
+ORD-1050,2024-06-27,West,Delhi,Home Office,Technology,Monitor,2747.6,9,0.54,716.91
+ORD-1051,2024-03-27,South,Kolkata,Home Office,Office Supplies,Pen,1639.71,3,0.54,237.27
+ORD-1052,2024-02-20,East,Mumbai,Consumer,Office Supplies,Notebook,1234.77,4,0.58,-68.68
+ORD-1053,2024-06-12,South,Kolkata,Home Office,Technology,Laptop,4600.41,9,0.4,-204.11
+ORD-1054,2024-08-17,West,Delhi,Consumer,Furniture,Chair,4073.8,5,0.23,-686.38
+ORD-1055,2024-08-23,East,Chennai,Home Office,Office Supplies,Pen,1351.61,6,0.06,48.96
+ORD-1056,2024-03-05,West,Delhi,Consumer,Office Supplies,Stapler,4521.15,3,0.14,-648.35
+ORD-1057,2024-12-05,South,Bangalore,Corporate,Technology,Printer,4762.41,5,0.34,1019.11
+ORD-1058,2024-05-04,South,Kolkata,Home Office,Office Supplies,Notebook,2995.45,8,0.38,558.49
+ORD-1059,2024-06-07,Central,Hyderabad,Home Office,Furniture,Chair,3132.12,7,0.43,631.32
+ORD-1060,2024-10-12,West,Kolkata,Home Office,Technology,Printer,377.33,7,0.34,128.63
+ORD-1061,2024-07-15,South,Delhi,Home Office,Office Supplies,Pen,2347.89,2,0.12,-207.25
+ORD-1062,2024-10-20,South,Mumbai,Corporate,Office Supplies,Stapler,1080.9,6,0.61,6.6
+ORD-1063,2024-04-01,Central,Mumbai,Corporate,Office Supplies,Stapler,1151.76,2,0.41,-35.06
+ORD-1064,2024-06-16,Central,Delhi,Home Office,Office Supplies,Paper,2016.62,6,0.6,329.32
+ORD-1065,2024-11-08,South,Kolkata,Corporate,Office Supplies,Paper,2590.12,9,0.36,804.04
+ORD-1066,2024-07-15,East,Hyderabad,Home Office,Office Supplies,Pen,396.46,6,0.54,16.55
+ORD-1067,2024-07-25,East,Hyderabad,Corporate,Furniture,Sofa,1274.37,6,0.64,288.38
+ORD-1068,2024-07-16,Central,Bangalore,Consumer,Office Supplies,Paper,2605.86,10,0.05,469.67
+ORD-1069,2024-10-22,West,Mumbai,Consumer,Technology,Laptop,1290.98,3,0.53,47.17
+ORD-1070,2024-01-08,Central,Chennai,Consumer,Technology,Printer,3744.43,4,0.01,-177.77
+ORD-1071,2024-12-19,East,Delhi,Home Office,Furniture,Chair,1752.8,8,0.05,-122.92
+ORD-1072,2024-08-05,West,Hyderabad,Corporate,Technology,Monitor,1537.07,6,0.07,151.2
+ORD-1073,2024-08-07,East,Mumbai,Corporate,Technology,Monitor,4865.72,6,0.07,-699.1
+ORD-1074,2024-01-02,South,Delhi,Corporate,Office Supplies,Notebook,2701.05,3,0.3,-416.19
+ORD-1075,2024-08-26,West,Delhi,Home Office,Technology,Phone,1423.6,10,0.65,184.56
+ORD-1076,2024-06-06,South,Chennai,Consumer,Office Supplies,Paper,1783.57,7,0.0,547.18
+ORD-1077,2024-04-13,Central,Kolkata,Consumer,Office Supplies,Stapler,2058.99,3,0.12,391.91
+ORD-1078,2024-11-15,Central,Hyderabad,Home Office,Office Supplies,Pen,796.06,10,0.65,38.89
+ORD-1079,2024-03-05,Central,Chennai,Home Office,Furniture,Chair,1131.82,1,0.24,286.21
+ORD-1080,2024-11-10,Central,Chennai,Home Office,Office Supplies,Notebook,2331.77,4,0.44,119.73
+ORD-1081,2024-06-24,South,Mumbai,Corporate,Furniture,Sofa,3430.59,9,0.2,-591.88
+ORD-1082,2024-09-12,South,Bangalore,Consumer,Furniture,Table,3044.65,4,0.01,-458.75
+ORD-1083,2024-02-26,South,Chennai,Consumer,Furniture,Table,2898.61,6,0.57,365.64
+ORD-1084,2024-04-05,East,Delhi,Home Office,Technology,Monitor,307.39,10,0.28,80.03
+ORD-1085,2024-02-24,Central,Bangalore,Home Office,Technology,Monitor,4882.75,3,0.22,586.24
+ORD-1086,2024-09-07,West,Delhi,Home Office,Office Supplies,Stapler,403.83,7,0.44,-43.04
+ORD-1087,2024-08-21,South,Bangalore,Corporate,Technology,Monitor,100.4,2,0.67,17.05
+ORD-1088,2024-12-14,West,Mumbai,Corporate,Office Supplies,Notebook,1690.13,8,0.08,-299.18
+ORD-1089,2024-01-07,West,Hyderabad,Home Office,Furniture,Chair,195.2,9,0.36,34.91
+ORD-1090,2024-09-02,South,Hyderabad,Consumer,Office Supplies,Pen,1969.55,4,0.67,115.78
+ORD-1091,2024-11-02,Central,Kolkata,Corporate,Furniture,Table,3466.01,2,0.03,587.33
+ORD-1092,2024-02-23,East,Hyderabad,Consumer,Technology,Laptop,3204.65,3,0.39,600.24
+ORD-1093,2024-12-29,South,Chennai,Consumer,Furniture,Table,2359.14,10,0.68,390.24
+ORD-1094,2024-06-20,Central,Mumbai,Home Office,Furniture,Chair,849.83,2,0.35,-67.89
+ORD-1095,2024-04-23,West,Bangalore,Consumer,Technology,Printer,687.03,2,0.58,-22.54
+ORD-1096,2024-10-24,South,Delhi,Corporate,Furniture,Sofa,1909.0,6,0.68,277.42
+ORD-1097,2024-08-05,South,Kolkata,Home Office,Furniture,Sofa,3176.98,8,0.02,-505.32
+ORD-1098,2024-12-07,South,Hyderabad,Consumer,Technology,Laptop,2704.13,8,0.51,473.25
+ORD-1099,2024-04-24,South,Chennai,Corporate,Technology,Printer,1846.02,2,0.37,399.49
+ORD-1100,2024-11-12,West,Bangalore,Corporate,Technology,Laptop,178.04,9,0.33,-24.19
+ORD-1101,2024-06-15,East,Kolkata,Corporate,Office Supplies,Notebook,1285.39,5,0.18,-55.54
+ORD-1102,2024-10-14,East,Hyderabad,Consumer,Office Supplies,Paper,2525.73,5,0.57,-75.22
+ORD-1103,2024-12-15,Central,Delhi,Home Office,Furniture,Table,4654.31,6,0.09,-767.51
+ORD-1104,2024-06-18,South,Delhi,Corporate,Technology,Laptop,3626.41,5,0.08,63.05
+ORD-1105,2024-09-08,West,Kolkata,Home Office,Technology,Printer,4523.22,1,0.01,-618.66
+ORD-1106,2024-02-20,Central,Mumbai,Consumer,Technology,Laptop,1312.8,10,0.68,294.05
+ORD-1107,2024-04-23,West,Bangalore,Consumer,Furniture,Table,217.12,9,0.1,58.11
+ORD-1108,2024-04-10,East,Bangalore,Consumer,Technology,Laptop,1917.11,8,0.23,-133.65
+ORD-1109,2024-11-20,West,Hyderabad,Corporate,Furniture,Sofa,3955.99,2,0.62,-352.91
+ORD-1110,2024-09-20,Central,Hyderabad,Consumer,Office Supplies,Paper,337.47,10,0.07,35.48
+ORD-1111,2024-06-02,East,Bangalore,Corporate,Technology,Printer,3251.3,5,0.14,876.32
+ORD-1112,2024-06-27,Central,Hyderabad,Home Office,Technology,Phone,1611.2,10,0.17,242.13
+ORD-1113,2024-08-31,Central,Chennai,Consumer,Technology,Printer,3839.59,5,0.17,95.65
+ORD-1114,2024-10-18,West,Delhi,Home Office,Office Supplies,Stapler,237.8,7,0.08,-30.17
+ORD-1115,2024-10-08,South,Kolkata,Corporate,Technology,Printer,3795.46,9,0.13,338.6
+ORD-1116,2024-11-07,West,Hyderabad,Home Office,Office Supplies,Stapler,2027.6,2,0.69,99.01
+ORD-1117,2024-09-19,South,Bangalore,Consumer,Furniture,Table,3169.45,10,0.5,548.3
+ORD-1118,2024-09-03,Central,Hyderabad,Corporate,Technology,Laptop,2414.42,3,0.36,76.91
+ORD-1119,2024-10-26,Central,Bangalore,Consumer,Office Supplies,Pen,1699.85,9,0.53,502.39
+ORD-1120,2024-09-15,West,Hyderabad,Corporate,Technology,Laptop,3165.31,2,0.25,43.95
+ORD-1121,2024-02-13,East,Bangalore,Consumer,Office Supplies,Stapler,2857.42,2,0.5,679.98
+ORD-1122,2024-11-23,East,Bangalore,Consumer,Office Supplies,Paper,2688.92,10,0.05,-28.96
+ORD-1123,2024-08-13,South,Bangalore,Consumer,Furniture,Sofa,1361.68,5,0.51,-17.9
+ORD-1124,2024-03-21,South,Chennai,Consumer,Furniture,Sofa,1674.14,9,0.59,-302.88
+ORD-1125,2024-10-05,West,Hyderabad,Home Office,Furniture,Chair,1820.55,9,0.03,-171.16
+ORD-1126,2024-11-30,South,Chennai,Corporate,Office Supplies,Pen,650.21,6,0.11,64.7
+ORD-1127,2024-06-06,East,Bangalore,Consumer,Office Supplies,Notebook,4238.72,9,0.24,164.83
+ORD-1128,2024-06-08,Central,Chennai,Consumer,Furniture,Sofa,2884.71,10,0.27,-333.85
+ORD-1129,2024-12-03,West,Chennai,Corporate,Office Supplies,Pen,2265.78,6,0.16,720.82
+ORD-1130,2024-05-22,West,Hyderabad,Corporate,Technology,Laptop,560.27,1,0.15,-54.13
+ORD-1131,2024-02-24,East,Kolkata,Home Office,Furniture,Table,2867.61,6,0.2,513.07
+ORD-1132,2024-09-17,Central,Chennai,Corporate,Office Supplies,Pen,1880.4,4,0.58,430.55
+ORD-1133,2024-06-13,East,Hyderabad,Consumer,Office Supplies,Paper,2863.13,1,0.28,381.7
+ORD-1134,2024-01-10,East,Delhi,Consumer,Office Supplies,Stapler,4275.7,9,0.24,1422.87
+ORD-1135,2024-12-29,East,Hyderabad,Corporate,Furniture,Bookcase,4683.46,9,0.69,1091.04
+ORD-1136,2024-11-16,West,Mumbai,Corporate,Technology,Phone,2481.32,9,0.01,131.89
+ORD-1137,2024-02-24,South,Hyderabad,Consumer,Technology,Printer,554.26,5,0.66,104.4
+ORD-1138,2024-05-24,West,Mumbai,Corporate,Office Supplies,Paper,2678.26,10,0.67,-2.58
+ORD-1139,2024-11-10,East,Kolkata,Consumer,Office Supplies,Paper,3593.69,7,0.35,-488.32
+ORD-1140,2024-08-29,West,Delhi,Home Office,Furniture,Chair,840.07,7,0.55,130.74
+ORD-1141,2024-08-03,West,Hyderabad,Corporate,Technology,Laptop,3813.63,1,0.31,-503.93
+ORD-1142,2024-09-19,Central,Bangalore,Consumer,Technology,Printer,4961.81,2,0.03,-839.91
+ORD-1143,2024-12-30,East,Chennai,Home Office,Office Supplies,Pen,1542.44,6,0.62,-105.57
+ORD-1144,2024-09-30,South,Delhi,Corporate,Office Supplies,Paper,4506.05,6,0.44,506.94
+ORD-1145,2024-01-19,West,Delhi,Home Office,Furniture,Bookcase,139.47,6,0.07,23.43
+ORD-1146,2024-12-24,West,Kolkata,Corporate,Office Supplies,Stapler,1936.73,2,0.4,302.99
+ORD-1147,2024-04-17,West,Hyderabad,Home Office,Technology,Phone,231.21,8,0.49,41.56
+ORD-1148,2024-02-14,South,Bangalore,Corporate,Technology,Printer,1473.71,4,0.33,-251.97
+ORD-1149,2024-06-19,East,Hyderabad,Home Office,Office Supplies,Paper,4360.32,6,0.23,1162.23
+ORD-1150,2024-10-17,South,Bangalore,Consumer,Office Supplies,Stapler,1767.6,9,0.44,312.46
+ORD-1151,2024-11-05,South,Mumbai,Consumer,Technology,Phone,4966.67,3,0.58,-203.29
+ORD-1152,2024-09-05,East,Mumbai,Home Office,Furniture,Bookcase,2339.17,4,0.2,-32.96
+ORD-1153,2024-11-15,South,Delhi,Home Office,Furniture,Sofa,4653.01,4,0.63,370.93
+ORD-1154,2024-05-02,West,Hyderabad,Home Office,Office Supplies,Stapler,2985.27,4,0.19,682.85
+ORD-1155,2024-01-13,East,Chennai,Consumer,Furniture,Sofa,4701.29,10,0.06,-10.82
+ORD-1156,2024-06-09,Central,Delhi,Corporate,Office Supplies,Pen,2285.77,3,0.09,-226.74
+ORD-1157,2024-03-02,West,Kolkata,Consumer,Furniture,Bookcase,1929.69,4,0.18,287.04
+ORD-1158,2024-09-26,South,Hyderabad,Home Office,Office Supplies,Notebook,4744.64,8,0.35,89.09
+ORD-1159,2024-05-27,Central,Bangalore,Consumer,Office Supplies,Pen,4974.04,2,0.39,1727.02
+ORD-1160,2024-04-14,Central,Kolkata,Consumer,Furniture,Sofa,3674.08,2,0.39,-594.56
+ORD-1161,2024-10-12,South,Mumbai,Corporate,Office Supplies,Pen,4926.34,9,0.0,987.35
+ORD-1162,2024-10-13,West,Mumbai,Corporate,Furniture,Chair,1000.25,6,0.62,284.0
+ORD-1163,2024-05-10,South,Delhi,Corporate,Furniture,Bookcase,2192.43,8,0.05,-8.09
+ORD-1164,2024-07-16,South,Chennai,Corporate,Technology,Printer,3271.33,2,0.11,-543.61
+ORD-1165,2024-08-16,West,Kolkata,Consumer,Office Supplies,Pen,1657.23,4,0.06,23.67
+ORD-1166,2024-06-16,Central,Delhi,Home Office,Office Supplies,Paper,2728.46,5,0.61,810.55
+ORD-1167,2024-12-16,Central,Mumbai,Corporate,Office Supplies,Paper,925.33,3,0.64,-29.71
+ORD-1168,2024-04-05,West,Kolkata,Consumer,Office Supplies,Stapler,4032.6,6,0.49,105.87
+ORD-1169,2024-11-19,Central,Mumbai,Corporate,Office Supplies,Notebook,4699.71,8,0.08,-721.15
+ORD-1170,2024-09-01,South,Mumbai,Home Office,Technology,Printer,4873.45,1,0.56,-594.23
+ORD-1171,2024-12-08,South,Delhi,Home Office,Furniture,Sofa,231.13,9,0.18,-20.02
+ORD-1172,2024-06-13,South,Chennai,Consumer,Office Supplies,Paper,4545.54,9,0.61,-821.6
+ORD-1173,2024-03-18,Central,Bangalore,Home Office,Furniture,Chair,2812.89,10,0.3,-394.25
+ORD-1174,2024-02-05,East,Delhi,Home Office,Office Supplies,Paper,2151.61,9,0.46,-31.71
+ORD-1175,2024-01-08,Central,Bangalore,Corporate,Technology,Laptop,691.13,8,0.4,241.71
+ORD-1176,2024-02-08,South,Bangalore,Consumer,Office Supplies,Stapler,679.02,10,0.45,-3.31
+ORD-1177,2024-02-15,South,Mumbai,Consumer,Furniture,Chair,4974.42,5,0.59,-458.9
+ORD-1178,2024-06-11,Central,Mumbai,Consumer,Office Supplies,Pen,4422.94,8,0.49,243.48
+ORD-1179,2024-08-11,Central,Chennai,Corporate,Furniture,Bookcase,2413.79,2,0.17,237.89
+ORD-1180,2024-10-31,South,Hyderabad,Corporate,Furniture,Sofa,1990.55,5,0.11,109.33
+ORD-1181,2024-05-20,West,Chennai,Consumer,Office Supplies,Notebook,1181.4,10,0.28,-169.85
+ORD-1182,2024-12-27,South,Mumbai,Consumer,Technology,Printer,1138.81,10,0.07,-196.2
+ORD-1183,2024-12-27,South,Kolkata,Corporate,Technology,Laptop,1697.89,9,0.41,526.22
+ORD-1184,2024-09-07,East,Chennai,Home Office,Office Supplies,Paper,1475.75,5,0.09,214.22
+ORD-1185,2024-10-18,West,Chennai,Corporate,Technology,Monitor,4848.04,7,0.42,962.64
+ORD-1186,2024-02-17,South,Bangalore,Consumer,Furniture,Sofa,1689.69,7,0.29,147.72
+ORD-1187,2024-01-30,East,Bangalore,Corporate,Furniture,Sofa,3534.54,4,0.41,29.91
+ORD-1188,2024-11-29,Central,Chennai,Home Office,Office Supplies,Stapler,2069.5,2,0.26,299.95
+ORD-1189,2024-03-23,South,Bangalore,Consumer,Technology,Monitor,2352.82,2,0.62,580.37
+ORD-1190,2024-01-30,South,Bangalore,Corporate,Office Supplies,Stapler,2068.1,9,0.09,-204.86
+ORD-1191,2024-03-03,West,Bangalore,Home Office,Furniture,Table,2971.77,1,0.08,-470.63
+ORD-1192,2024-08-21,West,Kolkata,Home Office,Furniture,Table,2553.11,3,0.01,277.75
+ORD-1193,2024-12-18,South,Hyderabad,Home Office,Furniture,Sofa,4183.67,6,0.45,-19.12
+ORD-1194,2024-09-15,West,Kolkata,Corporate,Technology,Monitor,991.14,6,0.46,64.9
+ORD-1195,2024-02-17,Central,Kolkata,Corporate,Technology,Monitor,1634.0,3,0.39,-68.02
+ORD-1196,2024-04-23,Central,Delhi,Corporate,Furniture,Sofa,3467.53,9,0.38,54.28
+ORD-1197,2024-04-24,East,Kolkata,Corporate,Technology,Phone,4173.66,2,0.47,721.85
+ORD-1198,2024-04-17,West,Delhi,Consumer,Technology,Phone,2829.04,8,0.24,597.46
+ORD-1199,2024-07-20,Central,Kolkata,Corporate,Office Supplies,Stapler,845.82,1,0.21,-68.76
+ORD-1200,2024-01-22,Central,Hyderabad,Consumer,Office Supplies,Notebook,3022.33,5,0.21,-62.14
+ORD-1201,2024-01-05,West,Bangalore,Home Office,Furniture,Bookcase,4842.77,4,0.33,1476.92
+ORD-1202,2024-07-31,Central,Hyderabad,Consumer,Office Supplies,Pen,4417.31,7,0.44,54.09
+ORD-1203,2024-11-08,East,Bangalore,Corporate,Furniture,Table,3577.14,7,0.4,-223.14
+ORD-1204,2024-12-21,West,Mumbai,Consumer,Furniture,Sofa,1007.12,6,0.27,8.2
+ORD-1205,2024-08-22,West,Delhi,Consumer,Technology,Monitor,574.04,2,0.38,15.83
+ORD-1206,2024-02-19,East,Bangalore,Home Office,Furniture,Sofa,438.18,5,0.06,65.76
+ORD-1207,2024-03-04,Central,Kolkata,Home Office,Furniture,Sofa,2580.23,3,0.08,306.56
+ORD-1208,2024-02-28,Central,Mumbai,Home Office,Technology,Monitor,2343.56,5,0.26,676.8
+ORD-1209,2024-10-10,West,Delhi,Corporate,Technology,Printer,4639.0,2,0.46,-652.15
+ORD-1210,2024-12-23,West,Chennai,Home Office,Furniture,Sofa,1027.15,8,0.66,61.87
+ORD-1211,2024-01-29,West,Kolkata,Home Office,Furniture,Chair,4985.23,7,0.19,-200.57
+ORD-1212,2024-02-13,South,Delhi,Consumer,Furniture,Table,2122.43,8,0.35,197.04
+ORD-1213,2024-05-22,Central,Mumbai,Consumer,Technology,Laptop,1707.5,8,0.11,-341.3
+ORD-1214,2024-08-15,Central,Hyderabad,Corporate,Furniture,Chair,1425.81,8,0.08,188.18
+ORD-1215,2024-10-06,East,Delhi,Consumer,Furniture,Sofa,838.7,6,0.49,-143.95
+ORD-1216,2024-08-03,East,Bangalore,Home Office,Technology,Laptop,4433.1,9,0.22,-613.38
+ORD-1217,2024-10-20,West,Hyderabad,Consumer,Office Supplies,Pen,559.34,4,0.61,73.78
+ORD-1218,2024-05-30,East,Hyderabad,Home Office,Office Supplies,Pen,1918.53,3,0.65,615.48
+ORD-1219,2024-02-18,Central,Chennai,Corporate,Office Supplies,Pen,4621.11,5,0.02,-119.85
+ORD-1220,2024-09-11,East,Chennai,Consumer,Technology,Printer,3984.42,2,0.56,-786.1
+ORD-1221,2024-01-04,Central,Chennai,Consumer,Office Supplies,Pen,4181.52,3,0.41,-205.38
+ORD-1222,2024-07-14,East,Mumbai,Consumer,Furniture,Sofa,4034.23,9,0.03,-282.38
+ORD-1223,2024-01-03,Central,Kolkata,Consumer,Technology,Monitor,1377.08,2,0.09,33.72
+ORD-1224,2024-03-24,Central,Bangalore,Home Office,Furniture,Chair,3578.47,6,0.03,998.03
+ORD-1225,2024-07-28,East,Delhi,Corporate,Technology,Phone,4430.02,1,0.59,296.53
+ORD-1226,2024-06-19,South,Delhi,Consumer,Technology,Laptop,777.79,5,0.1,20.99
+ORD-1227,2024-03-19,South,Delhi,Home Office,Office Supplies,Paper,2420.17,5,0.62,-161.48
+ORD-1228,2024-10-01,Central,Kolkata,Home Office,Technology,Printer,3555.16,8,0.02,962.55
+ORD-1229,2024-12-25,Central,Mumbai,Consumer,Furniture,Sofa,1960.34,5,0.01,636.99
+ORD-1230,2024-11-04,West,Chennai,Corporate,Technology,Laptop,2184.48,9,0.15,748.97
+ORD-1231,2024-04-05,Central,Mumbai,Home Office,Office Supplies,Paper,440.75,6,0.24,133.3
+ORD-1232,2024-02-23,East,Chennai,Home Office,Office Supplies,Pen,4085.66,1,0.33,101.05
+ORD-1233,2024-05-16,East,Bangalore,Home Office,Technology,Monitor,2619.87,1,0.3,138.94
+ORD-1234,2024-09-29,South,Chennai,Corporate,Office Supplies,Paper,4588.93,1,0.64,1000.79
+ORD-1235,2024-01-02,Central,Hyderabad,Corporate,Technology,Printer,3481.76,3,0.15,-225.82
+ORD-1236,2024-01-30,East,Kolkata,Corporate,Furniture,Sofa,1083.13,8,0.38,-80.8
+ORD-1237,2024-07-06,West,Bangalore,Corporate,Technology,Phone,1631.3,1,0.67,218.11
+ORD-1238,2024-05-06,South,Hyderabad,Consumer,Office Supplies,Paper,3912.82,10,0.12,-17.94
+ORD-1239,2024-09-18,South,Mumbai,Consumer,Furniture,Sofa,4625.75,1,0.55,-409.65
+ORD-1240,2024-11-18,South,Chennai,Consumer,Technology,Phone,2957.74,6,0.15,938.99
+ORD-1241,2024-05-23,East,Hyderabad,Home Office,Office Supplies,Paper,4870.34,8,0.24,693.72
+ORD-1242,2024-12-18,Central,Hyderabad,Home Office,Office Supplies,Stapler,3135.52,1,0.6,444.88
+ORD-1243,2024-03-30,South,Mumbai,Home Office,Technology,Printer,1351.8,8,0.32,435.84
+ORD-1244,2024-09-19,South,Mumbai,Consumer,Office Supplies,Paper,2665.67,5,0.23,-188.98
+ORD-1245,2024-08-03,South,Chennai,Corporate,Technology,Phone,2827.24,4,0.32,963.24
+ORD-1246,2024-08-15,West,Hyderabad,Home Office,Technology,Laptop,2727.3,5,0.45,-369.92
+ORD-1247,2024-05-24,South,Hyderabad,Corporate,Furniture,Chair,2042.8,4,0.45,269.37
+ORD-1248,2024-08-12,West,Kolkata,Consumer,Furniture,Table,779.93,8,0.62,106.91
+ORD-1249,2024-10-17,East,Delhi,Consumer,Furniture,Sofa,4560.58,5,0.19,1447.95
+ORD-1250,2024-06-26,West,Hyderabad,Home Office,Office Supplies,Pen,1282.77,10,0.0,348.64
+ORD-1251,2024-07-27,East,Kolkata,Home Office,Technology,Laptop,1821.89,9,0.43,-316.97
+ORD-1252,2024-11-15,East,Mumbai,Home Office,Office Supplies,Notebook,1633.43,5,0.49,193.91
+ORD-1253,2024-11-21,South,Hyderabad,Consumer,Office Supplies,Pen,4116.95,7,0.38,249.94
+ORD-1254,2024-07-26,Central,Kolkata,Home Office,Technology,Phone,4447.23,10,0.49,-252.39
+ORD-1255,2024-10-26,West,Kolkata,Corporate,Office Supplies,Paper,4039.56,8,0.38,-360.51
+ORD-1256,2024-07-28,South,Delhi,Consumer,Furniture,Chair,4561.4,1,0.15,834.69
+ORD-1257,2024-10-07,Central,Mumbai,Corporate,Technology,Phone,3032.34,10,0.13,-304.29
+ORD-1258,2024-09-19,Central,Delhi,Home Office,Furniture,Chair,4770.76,9,0.42,1401.07
+ORD-1259,2024-06-16,West,Hyderabad,Home Office,Furniture,Sofa,242.9,1,0.47,38.36
+ORD-1260,2024-06-26,Central,Hyderabad,Home Office,Office Supplies,Pen,2663.93,10,0.12,360.58
+ORD-1261,2024-09-23,West,Chennai,Consumer,Technology,Laptop,2624.79,9,0.51,187.68
+ORD-1262,2024-10-30,Central,Mumbai,Corporate,Furniture,Bookcase,704.14,6,0.4,49.43
+ORD-1263,2024-03-01,West,Bangalore,Consumer,Furniture,Chair,1256.22,4,0.49,215.33
+ORD-1264,2024-03-21,East,Bangalore,Consumer,Furniture,Bookcase,4984.31,7,0.12,-634.63
+ORD-1265,2024-03-26,East,Hyderabad,Home Office,Technology,Phone,2610.5,4,0.09,113.93
+ORD-1266,2024-04-13,West,Delhi,Home Office,Office Supplies,Paper,2093.41,5,0.2,64.8
+ORD-1267,2024-02-09,South,Chennai,Consumer,Furniture,Chair,1648.37,2,0.21,111.85
+ORD-1268,2024-05-14,Central,Mumbai,Corporate,Furniture,Bookcase,699.61,9,0.16,-64.65
+ORD-1269,2024-05-02,East,Hyderabad,Home Office,Furniture,Sofa,1328.86,5,0.64,203.27
+ORD-1270,2024-08-16,South,Bangalore,Home Office,Furniture,Chair,3314.06,1,0.24,-214.71
+ORD-1271,2024-12-02,East,Delhi,Consumer,Office Supplies,Notebook,1758.79,6,0.13,-291.05
+ORD-1272,2024-07-06,East,Hyderabad,Home Office,Furniture,Table,125.21,1,0.2,24.34
+ORD-1273,2024-11-23,Central,Chennai,Consumer,Office Supplies,Stapler,2416.61,5,0.33,-117.97
+ORD-1274,2024-11-06,West,Delhi,Home Office,Furniture,Sofa,3733.93,2,0.33,557.57
+ORD-1275,2024-07-06,East,Chennai,Consumer,Office Supplies,Stapler,3227.07,1,0.39,413.76
+ORD-1276,2024-03-08,Central,Bangalore,Corporate,Office Supplies,Notebook,2443.01,7,0.1,51.57
+ORD-1277,2024-11-06,South,Delhi,Corporate,Furniture,Table,3013.93,6,0.09,-587.22
+ORD-1278,2024-07-15,Central,Hyderabad,Consumer,Furniture,Sofa,1279.4,7,0.22,-49.17
+ORD-1279,2024-11-01,West,Kolkata,Corporate,Office Supplies,Paper,763.43,6,0.47,-43.34
+ORD-1280,2024-12-19,South,Chennai,Corporate,Furniture,Sofa,1850.11,2,0.15,-58.05
+ORD-1281,2024-03-17,East,Delhi,Corporate,Technology,Printer,1430.38,5,0.31,196.63
+ORD-1282,2024-04-28,West,Bangalore,Consumer,Office Supplies,Notebook,4551.96,4,0.52,1281.38
+ORD-1283,2024-11-01,Central,Chennai,Consumer,Office Supplies,Notebook,1524.28,6,0.65,221.95
+ORD-1284,2024-06-07,West,Chennai,Home Office,Furniture,Table,4867.34,9,0.06,415.85
+ORD-1285,2024-02-05,Central,Delhi,Corporate,Technology,Monitor,1576.04,5,0.26,524.57
+ORD-1286,2024-03-21,East,Bangalore,Consumer,Office Supplies,Notebook,4254.57,5,0.18,1183.07
+ORD-1287,2024-04-24,South,Bangalore,Corporate,Technology,Printer,1971.64,5,0.06,-120.08
+ORD-1288,2024-03-26,Central,Mumbai,Home Office,Office Supplies,Paper,1280.53,10,0.27,40.35
+ORD-1289,2024-11-01,East,Chennai,Home Office,Furniture,Sofa,866.66,4,0.45,186.83
+ORD-1290,2024-05-17,South,Kolkata,Home Office,Office Supplies,Pen,1067.48,3,0.45,368.39
+ORD-1291,2024-04-12,East,Delhi,Home Office,Furniture,Sofa,817.45,7,0.09,-81.2
+ORD-1292,2024-11-26,West,Delhi,Corporate,Furniture,Table,3948.08,5,0.25,14.59
+ORD-1293,2024-09-12,East,Hyderabad,Home Office,Technology,Printer,1467.26,2,0.29,155.6
+ORD-1294,2024-08-06,Central,Hyderabad,Consumer,Furniture,Sofa,3045.4,5,0.63,404.79
+ORD-1295,2024-03-12,West,Delhi,Corporate,Furniture,Bookcase,469.68,9,0.19,-21.86
+ORD-1296,2024-03-20,West,Bangalore,Home Office,Furniture,Sofa,4748.47,5,0.31,-88.22
+ORD-1297,2024-02-16,East,Kolkata,Consumer,Technology,Printer,1623.91,7,0.07,128.32
+ORD-1298,2024-03-28,South,Bangalore,Home Office,Technology,Printer,2730.68,9,0.07,-144.7
+ORD-1299,2024-11-14,East,Delhi,Home Office,Furniture,Table,2664.58,9,0.54,21.61
+ORD-1300,2024-04-20,Central,Hyderabad,Consumer,Technology,Phone,3175.08,3,0.06,298.41
+ORD-1301,2024-07-31,South,Kolkata,Consumer,Office Supplies,Paper,1031.44,10,0.02,-56.56
+ORD-1302,2024-09-01,East,Kolkata,Consumer,Technology,Printer,2583.34,6,0.53,605.93
+ORD-1303,2024-04-05,East,Chennai,Consumer,Technology,Phone,3131.59,4,0.13,1026.44
+ORD-1304,2024-08-19,West,Hyderabad,Home Office,Office Supplies,Stapler,4793.95,3,0.13,368.9
+ORD-1305,2024-11-24,West,Mumbai,Corporate,Office Supplies,Paper,2328.79,2,0.03,-385.64
+ORD-1306,2024-10-03,South,Mumbai,Consumer,Office Supplies,Pen,1160.7,5,0.64,131.45
+ORD-1307,2024-09-17,South,Kolkata,Corporate,Technology,Phone,1585.47,4,0.68,227.92
+ORD-1308,2024-03-27,West,Chennai,Corporate,Office Supplies,Pen,4309.19,3,0.24,869.27
+ORD-1309,2024-09-13,East,Bangalore,Corporate,Technology,Printer,4181.85,1,0.29,-388.59
+ORD-1310,2024-10-10,Central,Delhi,Consumer,Office Supplies,Pen,2939.82,4,0.19,738.21
+ORD-1311,2024-05-05,West,Bangalore,Corporate,Furniture,Chair,3792.74,7,0.48,363.15
+ORD-1312,2024-01-15,Central,Delhi,Consumer,Furniture,Table,4936.71,1,0.69,1530.54
+ORD-1313,2024-02-10,South,Kolkata,Corporate,Technology,Phone,920.56,4,0.17,-38.03
+ORD-1314,2024-08-18,East,Mumbai,Home Office,Office Supplies,Paper,3941.72,8,0.69,108.28
+ORD-1315,2024-11-20,Central,Bangalore,Consumer,Technology,Monitor,2825.48,2,0.61,-328.51
+ORD-1316,2024-05-26,West,Mumbai,Consumer,Technology,Phone,922.25,8,0.44,-119.47
+ORD-1317,2024-08-04,Central,Chennai,Corporate,Furniture,Bookcase,1301.03,6,0.21,237.82
+ORD-1318,2024-06-04,East,Bangalore,Consumer,Office Supplies,Paper,2605.7,2,0.47,248.32
+ORD-1319,2024-04-02,Central,Kolkata,Corporate,Office Supplies,Notebook,3691.76,4,0.57,1212.61
+ORD-1320,2024-08-27,South,Bangalore,Corporate,Office Supplies,Stapler,3618.89,5,0.28,1084.01
+ORD-1321,2024-07-09,Central,Bangalore,Consumer,Furniture,Table,2759.72,3,0.6,37.16
+ORD-1322,2024-01-13,East,Delhi,Home Office,Office Supplies,Stapler,832.56,9,0.53,141.54
+ORD-1323,2024-11-25,East,Bangalore,Home Office,Furniture,Sofa,4051.49,2,0.16,-785.77
+ORD-1324,2024-04-17,East,Chennai,Corporate,Technology,Printer,3807.44,6,0.62,-21.53
+ORD-1325,2024-11-18,West,Kolkata,Home Office,Technology,Printer,4979.02,4,0.67,1405.92
+ORD-1326,2024-05-24,West,Mumbai,Consumer,Office Supplies,Notebook,276.32,9,0.38,-22.34
+ORD-1327,2024-12-07,East,Hyderabad,Corporate,Furniture,Sofa,3033.2,6,0.43,-550.78
+ORD-1328,2024-01-21,Central,Hyderabad,Home Office,Technology,Monitor,140.21,2,0.27,1.61
+ORD-1329,2024-08-03,West,Bangalore,Consumer,Technology,Phone,555.01,6,0.0,27.09
+ORD-1330,2024-08-17,South,Delhi,Consumer,Furniture,Table,1102.62,2,0.45,-59.99
+ORD-1331,2024-03-24,West,Hyderabad,Home Office,Technology,Monitor,3088.28,9,0.32,-590.68
+ORD-1332,2024-09-09,West,Chennai,Corporate,Office Supplies,Paper,3353.49,5,0.49,920.31
+ORD-1333,2024-06-23,Central,Delhi,Consumer,Office Supplies,Notebook,2116.28,10,0.46,225.38
+ORD-1334,2024-09-20,East,Chennai,Corporate,Technology,Printer,2466.24,10,0.54,-238.19
+ORD-1335,2024-08-25,West,Delhi,Home Office,Furniture,Table,2987.2,4,0.1,268.89
+ORD-1336,2024-12-08,Central,Hyderabad,Corporate,Furniture,Sofa,2783.28,10,0.41,355.26
+ORD-1337,2024-08-19,West,Kolkata,Corporate,Furniture,Bookcase,852.87,9,0.28,120.14
+ORD-1338,2024-02-23,West,Delhi,Consumer,Furniture,Bookcase,798.76,8,0.65,90.72
+ORD-1339,2024-04-06,South,Hyderabad,Home Office,Technology,Laptop,3322.11,1,0.4,1067.73
+ORD-1340,2024-08-30,East,Chennai,Consumer,Technology,Printer,1079.9,1,0.42,-106.88
+ORD-1341,2024-10-08,South,Bangalore,Corporate,Furniture,Sofa,1652.8,8,0.09,227.0
+ORD-1342,2024-02-26,East,Kolkata,Home Office,Office Supplies,Notebook,3440.32,9,0.65,452.62
+ORD-1343,2024-07-23,East,Hyderabad,Corporate,Technology,Laptop,2084.16,6,0.38,102.95
+ORD-1344,2024-08-31,West,Hyderabad,Corporate,Furniture,Table,3509.82,1,0.6,69.63
+ORD-1345,2024-09-30,Central,Delhi,Consumer,Technology,Printer,3663.4,4,0.06,652.8
+ORD-1346,2024-03-24,Central,Delhi,Corporate,Technology,Laptop,386.05,10,0.05,34.03
+ORD-1347,2024-09-07,Central,Kolkata,Consumer,Office Supplies,Paper,2119.18,1,0.63,-242.33
+ORD-1348,2024-01-03,West,Delhi,Consumer,Technology,Phone,4505.17,5,0.18,1296.13
+ORD-1349,2024-05-05,West,Delhi,Corporate,Technology,Printer,4334.97,10,0.31,1463.58
+ORD-1350,2024-12-19,South,Chennai,Home Office,Technology,Monitor,4433.38,5,0.26,-780.57
+ORD-1351,2024-03-24,West,Bangalore,Consumer,Technology,Printer,1379.49,1,0.43,-136.02
+ORD-1352,2024-01-06,East,Mumbai,Corporate,Technology,Monitor,522.69,4,0.11,158.33
+ORD-1353,2024-05-09,Central,Chennai,Consumer,Furniture,Table,2965.01,2,0.68,89.97
+ORD-1354,2024-02-15,West,Chennai,Home Office,Office Supplies,Stapler,3638.38,7,0.27,378.37
+ORD-1355,2024-11-25,South,Bangalore,Consumer,Furniture,Chair,4659.98,10,0.53,-362.04
+ORD-1356,2024-07-02,South,Kolkata,Consumer,Furniture,Table,4785.73,1,0.02,957.3
+ORD-1357,2024-10-07,South,Delhi,Consumer,Technology,Phone,3324.79,1,0.13,896.29
+ORD-1358,2024-08-13,Central,Mumbai,Home Office,Office Supplies,Pen,1282.66,4,0.69,336.92
+ORD-1359,2024-08-07,Central,Kolkata,Corporate,Technology,Monitor,3806.88,1,0.4,-740.99
+ORD-1360,2024-06-20,South,Kolkata,Home Office,Office Supplies,Stapler,2816.25,2,0.47,-548.01
+ORD-1361,2024-01-29,East,Delhi,Home Office,Furniture,Table,2529.09,6,0.27,-245.31
+ORD-1362,2024-06-24,South,Chennai,Corporate,Technology,Laptop,3112.82,6,0.17,504.18
+ORD-1363,2024-09-15,South,Hyderabad,Home Office,Furniture,Chair,521.91,2,0.64,57.93
+ORD-1364,2024-04-06,South,Kolkata,Corporate,Technology,Phone,3067.67,2,0.56,-82.57
+ORD-1365,2024-04-10,South,Chennai,Home Office,Office Supplies,Stapler,1228.09,7,0.56,-218.18
+ORD-1366,2024-06-06,East,Mumbai,Home Office,Office Supplies,Stapler,3150.42,7,0.36,92.27
+ORD-1367,2024-12-28,West,Bangalore,Corporate,Furniture,Bookcase,4694.65,1,0.06,-5.62
+ORD-1368,2024-04-08,West,Kolkata,Corporate,Furniture,Table,1288.88,1,0.41,-38.04
+ORD-1369,2024-07-22,Central,Bangalore,Home Office,Furniture,Sofa,3806.45,7,0.57,55.36
+ORD-1370,2024-10-04,East,Kolkata,Corporate,Furniture,Bookcase,3121.79,2,0.44,563.33
+ORD-1371,2024-05-31,East,Kolkata,Corporate,Technology,Printer,4174.95,9,0.52,-448.24
+ORD-1372,2024-07-01,South,Kolkata,Home Office,Technology,Phone,4457.58,3,0.1,606.32
+ORD-1373,2024-03-12,Central,Bangalore,Corporate,Technology,Monitor,1993.46,1,0.22,244.4
+ORD-1374,2024-03-04,East,Hyderabad,Home Office,Office Supplies,Stapler,3560.61,8,0.23,-465.72
+ORD-1375,2024-05-26,Central,Kolkata,Home Office,Office Supplies,Paper,252.06,10,0.25,2.9
+ORD-1376,2024-03-01,West,Mumbai,Consumer,Furniture,Bookcase,439.34,2,0.36,14.41
+ORD-1377,2024-07-05,South,Kolkata,Home Office,Technology,Monitor,1771.91,7,0.55,513.69
+ORD-1378,2024-09-23,East,Hyderabad,Home Office,Office Supplies,Stapler,3180.09,2,0.63,365.93
+ORD-1379,2024-12-04,Central,Chennai,Home Office,Technology,Monitor,2694.89,8,0.44,924.79
+ORD-1380,2024-12-23,West,Delhi,Corporate,Office Supplies,Pen,2272.75,1,0.47,632.0
+ORD-1381,2024-01-01,Central,Kolkata,Corporate,Furniture,Sofa,1217.94,10,0.38,170.46
+ORD-1382,2024-06-17,West,Chennai,Corporate,Furniture,Sofa,3281.67,1,0.56,830.81
+ORD-1383,2024-09-10,Central,Hyderabad,Home Office,Office Supplies,Stapler,3629.81,2,0.7,949.5
+ORD-1384,2024-03-27,Central,Hyderabad,Corporate,Office Supplies,Pen,1651.36,4,0.24,-296.29
+ORD-1385,2024-04-16,West,Delhi,Home Office,Technology,Phone,3403.92,10,0.24,928.65
+ORD-1386,2024-08-20,East,Mumbai,Corporate,Office Supplies,Pen,1440.26,4,0.61,-82.79
+ORD-1387,2024-05-29,Central,Mumbai,Corporate,Office Supplies,Notebook,636.45,4,0.35,37.5
+ORD-1388,2024-02-28,South,Mumbai,Home Office,Furniture,Table,1793.38,10,0.46,533.24
+ORD-1389,2024-09-28,East,Mumbai,Consumer,Office Supplies,Paper,4835.36,9,0.37,-68.88
+ORD-1390,2024-04-21,West,Hyderabad,Consumer,Office Supplies,Notebook,2372.15,9,0.49,-283.93
+ORD-1391,2024-04-17,East,Mumbai,Corporate,Technology,Laptop,4622.57,8,0.16,-29.88
+ORD-1392,2024-09-29,South,Bangalore,Corporate,Furniture,Bookcase,1309.7,6,0.03,-174.75
+ORD-1393,2024-09-02,East,Bangalore,Consumer,Furniture,Bookcase,1276.3,8,0.24,-19.13
+ORD-1394,2024-01-01,South,Kolkata,Home Office,Furniture,Bookcase,2741.3,8,0.23,-340.53
+ORD-1395,2024-07-04,South,Kolkata,Home Office,Office Supplies,Pen,2064.37,10,0.58,314.8
+ORD-1396,2024-10-15,East,Bangalore,Home Office,Furniture,Sofa,1782.04,9,0.66,423.94
+ORD-1397,2024-03-24,South,Hyderabad,Home Office,Technology,Monitor,2403.2,8,0.59,-433.75
+ORD-1398,2024-11-15,East,Kolkata,Home Office,Technology,Laptop,1510.24,2,0.46,404.7
+ORD-1399,2024-04-06,Central,Mumbai,Corporate,Office Supplies,Pen,1429.21,5,0.58,475.8
+ORD-1400,2024-12-15,East,Mumbai,Corporate,Technology,Laptop,2094.33,9,0.03,350.12
+ORD-1401,2024-05-17,West,Kolkata,Consumer,Office Supplies,Stapler,2276.61,10,0.41,-410.96
+ORD-1402,2024-04-27,Central,Hyderabad,Home Office,Technology,Monitor,3393.87,2,0.33,-190.33
+ORD-1403,2024-01-13,South,Kolkata,Home Office,Furniture,Chair,3304.52,8,0.17,-141.16
+ORD-1404,2024-05-26,Central,Chennai,Corporate,Office Supplies,Pen,4710.61,1,0.13,-838.81
+ORD-1405,2024-12-24,West,Bangalore,Corporate,Technology,Printer,2688.45,10,0.63,814.5
+ORD-1406,2024-01-11,West,Chennai,Corporate,Office Supplies,Notebook,2451.84,5,0.28,46.4
+ORD-1407,2024-01-02,East,Hyderabad,Corporate,Furniture,Table,2761.48,6,0.61,-394.22
+ORD-1408,2024-02-19,East,Hyderabad,Consumer,Office Supplies,Paper,3115.27,7,0.66,205.57
+ORD-1409,2024-11-22,Central,Delhi,Consumer,Office Supplies,Stapler,1438.9,7,0.22,113.66
+ORD-1410,2024-07-05,South,Hyderabad,Corporate,Technology,Monitor,4187.29,10,0.55,562.55
+ORD-1411,2024-06-29,South,Chennai,Home Office,Office Supplies,Stapler,3430.4,8,0.39,711.02
+ORD-1412,2024-03-13,South,Mumbai,Home Office,Furniture,Table,2294.39,3,0.27,185.55
+ORD-1413,2024-11-19,South,Bangalore,Corporate,Furniture,Chair,994.88,7,0.23,138.42
+ORD-1414,2024-10-18,South,Kolkata,Consumer,Furniture,Bookcase,1528.14,9,0.61,223.18
+ORD-1415,2024-10-26,Central,Mumbai,Home Office,Office Supplies,Notebook,2588.83,7,0.56,-126.13
+ORD-1416,2024-02-16,Central,Bangalore,Corporate,Office Supplies,Pen,2302.41,7,0.68,106.93
+ORD-1417,2024-02-17,West,Chennai,Consumer,Office Supplies,Notebook,2951.8,7,0.6,143.8
+ORD-1418,2024-03-23,West,Delhi,Corporate,Technology,Phone,3535.66,3,0.66,-131.17
+ORD-1419,2024-10-05,West,Bangalore,Home Office,Office Supplies,Paper,510.34,2,0.31,11.06
+ORD-1420,2024-07-06,Central,Chennai,Home Office,Technology,Printer,4484.72,3,0.39,1259.42
+ORD-1421,2024-09-21,South,Kolkata,Consumer,Furniture,Bookcase,4704.05,9,0.03,-311.23
+ORD-1422,2024-10-14,West,Hyderabad,Corporate,Technology,Printer,3963.18,7,0.02,-436.01
+ORD-1423,2024-10-21,Central,Chennai,Consumer,Office Supplies,Stapler,653.68,7,0.29,-76.3
+ORD-1424,2024-07-12,West,Delhi,Home Office,Furniture,Sofa,1589.05,1,0.48,423.01
+ORD-1425,2024-09-30,Central,Bangalore,Corporate,Furniture,Chair,4000.31,7,0.61,-110.69
+ORD-1426,2024-12-16,East,Bangalore,Corporate,Technology,Printer,3108.35,1,0.03,862.18
+ORD-1427,2024-11-01,Central,Delhi,Corporate,Office Supplies,Stapler,1582.13,8,0.37,491.6
+ORD-1428,2024-12-27,West,Bangalore,Corporate,Technology,Laptop,4552.12,4,0.23,508.77
+ORD-1429,2024-05-31,East,Hyderabad,Consumer,Furniture,Table,3517.21,5,0.47,379.37
+ORD-1430,2024-03-20,South,Mumbai,Corporate,Technology,Phone,773.55,2,0.34,27.37
+ORD-1431,2024-02-14,West,Chennai,Corporate,Technology,Monitor,1973.67,8,0.09,528.29
+ORD-1432,2024-05-06,Central,Chennai,Corporate,Furniture,Sofa,558.01,2,0.13,-75.16
+ORD-1433,2024-12-23,Central,Bangalore,Corporate,Technology,Phone,580.0,10,0.5,180.51
+ORD-1434,2024-12-08,South,Chennai,Consumer,Office Supplies,Pen,4187.42,7,0.29,213.46
+ORD-1435,2024-01-16,South,Bangalore,Home Office,Office Supplies,Notebook,404.48,10,0.35,120.17
+ORD-1436,2024-11-16,East,Kolkata,Consumer,Technology,Monitor,1143.13,4,0.03,196.3
+ORD-1437,2024-12-05,Central,Hyderabad,Consumer,Office Supplies,Pen,4641.35,3,0.16,-722.32
+ORD-1438,2024-11-23,East,Mumbai,Consumer,Furniture,Table,148.1,9,0.29,25.79
+ORD-1439,2024-08-13,West,Kolkata,Consumer,Technology,Phone,2531.54,9,0.52,241.43
+ORD-1440,2024-12-18,West,Bangalore,Consumer,Technology,Laptop,423.54,7,0.27,24.97
+ORD-1441,2024-03-19,South,Bangalore,Corporate,Technology,Printer,2319.62,3,0.35,551.51
+ORD-1442,2024-05-11,West,Delhi,Consumer,Technology,Monitor,4479.05,4,0.38,-385.97
+ORD-1443,2024-07-29,Central,Mumbai,Corporate,Furniture,Sofa,3159.02,6,0.57,425.93
+ORD-1444,2024-07-23,South,Kolkata,Home Office,Technology,Printer,2639.56,3,0.45,-83.05
+ORD-1445,2024-09-20,Central,Bangalore,Home Office,Office Supplies,Paper,2938.12,6,0.39,403.89
+ORD-1446,2024-02-28,West,Kolkata,Home Office,Technology,Phone,1629.63,10,0.6,469.03
+ORD-1447,2024-06-14,West,Hyderabad,Home Office,Technology,Phone,1076.27,2,0.55,300.35
+ORD-1448,2024-02-11,Central,Chennai,Corporate,Furniture,Sofa,1149.65,8,0.02,35.19
+ORD-1449,2024-05-13,East,Chennai,Home Office,Technology,Laptop,4813.57,5,0.67,922.05
+ORD-1450,2024-07-12,West,Chennai,Corporate,Technology,Phone,2441.6,1,0.09,829.9
+ORD-1451,2024-07-01,West,Chennai,Corporate,Furniture,Table,888.06,5,0.34,222.64
+ORD-1452,2024-04-04,South,Mumbai,Corporate,Furniture,Table,3644.82,7,0.05,428.25
+ORD-1453,2024-08-07,Central,Bangalore,Home Office,Technology,Printer,3643.84,10,0.61,-506.25
+ORD-1454,2024-02-25,East,Bangalore,Home Office,Furniture,Table,1925.72,5,0.4,221.41
+ORD-1455,2024-01-14,East,Chennai,Consumer,Furniture,Sofa,458.38,9,0.11,-86.29
+ORD-1456,2024-08-24,East,Delhi,Home Office,Office Supplies,Stapler,3081.74,1,0.52,475.78
+ORD-1457,2024-08-14,South,Kolkata,Corporate,Office Supplies,Notebook,1085.48,1,0.64,-175.75
+ORD-1458,2024-01-07,South,Bangalore,Consumer,Furniture,Sofa,3165.32,10,0.1,-12.85
+ORD-1459,2024-12-07,Central,Bangalore,Home Office,Office Supplies,Pen,2894.68,4,0.27,262.23
+ORD-1460,2024-10-28,East,Hyderabad,Consumer,Office Supplies,Paper,3078.16,4,0.23,267.89
+ORD-1461,2024-09-19,East,Kolkata,Home Office,Furniture,Sofa,3906.51,1,0.12,719.62
+ORD-1462,2024-07-12,West,Mumbai,Home Office,Technology,Laptop,3584.04,7,0.46,1071.53
+ORD-1463,2024-07-26,Central,Bangalore,Home Office,Office Supplies,Notebook,2311.62,1,0.02,-117.83
+ORD-1464,2024-12-21,West,Mumbai,Consumer,Furniture,Sofa,1058.72,5,0.56,-22.2
+ORD-1465,2024-04-18,West,Hyderabad,Corporate,Furniture,Chair,1312.21,9,0.27,142.72
+ORD-1466,2024-02-14,West,Mumbai,Consumer,Furniture,Chair,870.4,2,0.39,-14.9
+ORD-1467,2024-05-01,South,Mumbai,Home Office,Furniture,Table,843.46,5,0.36,42.31
+ORD-1468,2024-03-02,South,Hyderabad,Consumer,Office Supplies,Pen,2792.79,9,0.66,-386.15
+ORD-1469,2024-09-28,Central,Hyderabad,Consumer,Furniture,Bookcase,2990.12,3,0.29,-156.83
+ORD-1470,2024-08-15,South,Bangalore,Home Office,Technology,Laptop,410.77,1,0.08,97.02
+ORD-1471,2024-08-28,East,Mumbai,Home Office,Office Supplies,Notebook,4755.36,3,0.59,117.23
+ORD-1472,2024-04-02,South,Hyderabad,Consumer,Technology,Phone,3171.36,6,0.15,389.71
+ORD-1473,2024-02-12,South,Chennai,Corporate,Technology,Printer,3837.0,9,0.68,1010.14
+ORD-1474,2024-06-30,West,Bangalore,Corporate,Office Supplies,Pen,1499.94,9,0.32,-84.23
+ORD-1475,2024-02-12,Central,Hyderabad,Consumer,Furniture,Chair,2018.66,2,0.53,553.79
+ORD-1476,2024-06-18,Central,Hyderabad,Consumer,Technology,Laptop,1627.97,8,0.21,397.66
+ORD-1477,2024-08-05,West,Delhi,Corporate,Technology,Phone,3337.35,1,0.14,1062.67
+ORD-1478,2024-09-18,South,Mumbai,Home Office,Office Supplies,Paper,332.75,7,0.17,96.89
+ORD-1479,2024-09-24,Central,Kolkata,Home Office,Technology,Printer,4523.8,3,0.29,1067.79
+ORD-1480,2024-02-09,Central,Hyderabad,Corporate,Office Supplies,Stapler,3335.67,3,0.17,298.79
+ORD-1481,2024-08-11,Central,Delhi,Corporate,Office Supplies,Notebook,3796.29,9,0.64,-609.28
+ORD-1482,2024-02-25,South,Kolkata,Home Office,Office Supplies,Stapler,2884.28,9,0.11,304.31
+ORD-1483,2024-07-07,West,Chennai,Consumer,Office Supplies,Paper,3306.29,4,0.55,-164.77
+ORD-1484,2024-07-27,East,Kolkata,Consumer,Office Supplies,Notebook,3004.16,3,0.46,202.21
+ORD-1485,2024-05-01,Central,Delhi,Corporate,Technology,Monitor,1070.67,9,0.11,-208.11
+ORD-1486,2024-03-04,South,Bangalore,Corporate,Office Supplies,Notebook,1490.1,9,0.38,70.4
+ORD-1487,2024-07-06,East,Hyderabad,Corporate,Technology,Monitor,1183.21,1,0.53,329.48
+ORD-1488,2024-09-16,South,Chennai,Home Office,Furniture,Table,4181.35,4,0.19,346.24
+ORD-1489,2024-07-22,West,Chennai,Home Office,Office Supplies,Stapler,665.9,10,0.29,137.56
+ORD-1490,2024-03-22,South,Hyderabad,Corporate,Office Supplies,Stapler,1873.73,10,0.06,402.87
+ORD-1491,2024-04-16,East,Mumbai,Consumer,Office Supplies,Stapler,1584.31,3,0.69,509.42
+ORD-1492,2024-02-25,East,Kolkata,Consumer,Technology,Laptop,2377.37,2,0.43,686.66
+ORD-1493,2024-03-20,Central,Mumbai,Corporate,Technology,Printer,4587.68,5,0.52,433.24
+ORD-1494,2024-10-05,East,Kolkata,Consumer,Office Supplies,Notebook,1915.62,7,0.28,318.21
+ORD-1495,2024-01-13,Central,Chennai,Corporate,Office Supplies,Stapler,4838.81,4,0.52,-762.39
+ORD-1496,2024-01-19,South,Hyderabad,Corporate,Technology,Printer,2722.7,3,0.51,796.62
+ORD-1497,2024-07-10,West,Hyderabad,Corporate,Technology,Phone,476.71,1,0.45,-56.12
+ORD-1498,2024-01-24,West,Chennai,Consumer,Office Supplies,Pen,4212.94,1,0.63,1050.87
+ORD-1499,2024-12-27,South,Bangalore,Corporate,Technology,Printer,605.48,5,0.18,195.85
